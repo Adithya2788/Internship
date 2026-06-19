@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Student registration form</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+            <!--these all are inline elements, so all will be in same line, so we use br-->
+            <label>Age:</label>
+            <input type="number" placeholder="Enter your age">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>date of birth:</label>
+            <input type="date" placeholder="enter your dob">
+
+            <label>phone number:</label>
+            <input type="tel" placeholder="enter your phone number">
+
+            <label>gender:</label>
+                <input type="radio" value="male" name="gender" />Male
+                <input type="radio" value="female" name="gender" />Female
+
+            <label>skills</label>
+                <input type="checkbox" />Programming 
+                <input type="checkbox" />Design 
+                <input type="checkbox" />Marketing
+            
+            <label>course</label>
+            <select>
+                <option value="cs">Computer Science</option>
+                <option value="maths">Mathematics</option>
+                <option value="physics">Physics</option>
+            </select>
+
+            <h3>hi i am Adithya</h3>
+
+            <label>about me</label>
+            <textarea rows="4" placeholder="Tell us about yourself"></textarea>
+
+            <button type="submit">Submit</button> <!--  OR<input type="submit" value="Submit">-->
+
+        </form>
+    </div>
+</body>
+
+</html>
+
+<!-- there are somany attributes in form and in html -->
